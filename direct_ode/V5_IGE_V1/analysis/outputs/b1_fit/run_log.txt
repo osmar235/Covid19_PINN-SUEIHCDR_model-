@@ -1,0 +1,41 @@
+L2 San Diego: 114 origins
+L2 Los Angeles: 114 origins
+L2 San Francisco: 114 origins
+L3 San Diego: 114 origins
+L3 Los Angeles: 114 origins
+L3 San Francisco: 114 origins
+L3B San Diego: 114 origins
+L3B Los Angeles: 114 origins
+L3B San Francisco: 114 origins
+L3T San Diego: 114 origins
+L3T Los Angeles: 114 origins
+L3T San Francisco: 114 origins
+
+End of window fit, all origins (MAE, normalized MAE):
+model        county    outcome   n      mae  nmae  male      bias
+   L2   Los Angeles admissions 114   32.296 0.206 0.491   -17.820
+   L2   Los Angeles      cases 114 1767.315 0.448 1.022 -1402.906
+   L2     San Diego admissions 114    6.446 0.148 0.137     2.081
+   L2     San Diego      cases 114  274.918 0.243 0.255   -59.071
+   L2 San Francisco admissions 114    1.090 0.145 0.190    -0.102
+   L2 San Francisco      cases 114   58.683 0.265 0.232    19.712
+   L3   Los Angeles admissions 114   22.609 0.144 0.142    12.022
+   L3   Los Angeles      cases 114  807.110 0.204 0.229    23.796
+   L3     San Diego admissions 114    5.983 0.137 0.115     3.175
+   L3     San Diego      cases 114  269.642 0.238 0.207    48.320
+   L3 San Francisco admissions 114    1.063 0.142 0.189    -0.126
+   L3 San Francisco      cases 114   66.253 0.299 0.238    26.858
+  L3B   Los Angeles admissions 114   20.653 0.131 0.140     6.388
+  L3B   Los Angeles      cases 114 1010.565 0.256 0.228   513.027
+  L3B     San Diego admissions 114    5.480 0.126 0.110     1.688
+  L3B     San Diego      cases 114  280.747 0.248 0.211    98.096
+  L3B San Francisco admissions 114    1.135 0.151 0.194    -0.392
+  L3B San Francisco      cases 114   72.345 0.326 0.243    33.847
+  L3T   Los Angeles admissions 114   18.853 0.120 0.139     1.669
+  L3T   Los Angeles      cases 114 1085.946 0.275 0.226   569.352
+  L3T     San Diego admissions 114    4.299 0.099 0.103     0.115
+  L3T     San Diego      cases 114  273.897 0.242 0.210    96.696
+  L3T San Francisco admissions 114    1.282 0.171 0.202    -0.459
+  L3T San Francisco      cases 114   72.579 0.327 0.244    33.281
+
+Saved to V5_IGE_V1\analysis\outputs\b1_fit/

@@ -1,0 +1,29 @@
+{
+  "script": "a_reference_check.py",
+  "script_sha256": "9928944dafcf0f8b1af5d77f4f95f9979d21f3ef70de4be8603c8fabb7eb2f3a",
+  "command": "C:\\Users\\osmar\\projects\\.venv\\Scripts\\python.exe V5_IGE_V1\\analysis\\a_reference_check.py --out V5_IGE_V1\\analysis\\outputs\\a_reference",
+  "args": {
+    "out": "V5_IGE_V1\\analysis\\outputs\\a_reference"
+  },
+  "run_utc": "2026-12-13T03:15:59.923397+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "inputs_sha256": {
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase16_layer2_c1\\primary_error_origin.csv": "9440976c2918c40eb58f5068e7b8f2f2eef54425a33f4b1383ca0fe23b8075fa",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17_layer3_c1\\primary_error_origin.csv": "4ccb8f8e3ce8328d8cd5b20642586ebae510ad1e0dfd25b4eb9f51485f96ee14",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17b_layer3b\\primary_error_origin.csv": "956a5ca3b857a553ae75f72df8e9c75a0827ee8dd8d22baee5721e2baa09a196",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17b_serology_c1\\serology_check.csv": "eae5507b264659100cf197029e53334dd09be75fdbb02ae515f45e6c86e594ad",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase18_scenarios\\reconstruction.csv": "73b0ebd5bc0bad3c0a282260a9ff6543deadafa5197b80f858caf96ddb1fac14",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase18_scenarios\\scenario_summary.csv": "2b91b586ae6bac7a547a0cd13f9ad82c962bf9bdfe21b7219426ceebde7dd105",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase18b_projections_v2\\projections_weekly.csv": "81ba6f1cd520f3436e4a761e0a88781f8c7c2cc6787fdbe1df252e09f3248128",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase19_layer3t\\primary_error_origin.csv": "748a45afbac5659e9a6846359d63c3341d0439ec589a79e58e5928d2e00ff7ed",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\V5_IGE_V1\\analysis\\v5_common.py": "ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1"
+  },
+  "outputs_sha256": {
+    "code_hashes.json": "09dfbab1b530338a4c47dd638a2dcba89f6ce340a8f2961d358586456df009c9",
+    "reference_check.csv": "91c1eb10bf18f9c148fb6d32053bde0c6fe9f502c7793af1daa3d1cb18dd027e"
+  }
+}

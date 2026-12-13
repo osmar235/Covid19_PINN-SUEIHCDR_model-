@@ -1,0 +1,84 @@
+Phase 18B, primary chain, by week ahead (median across origins):
+       county  h  n_origins  coverage  env_rel_width_median  P0_over_obs_median  P0_over_obs_median_growth  P0_over_obs_median_decline  pct_P3_median  pct_P4_median
+  Los Angeles  1         43     0.000                 0.000               1.001                      1.108                       0.957         -0.000          0.000
+  Los Angeles  2         43     0.000                 0.001               1.032                      1.421                       0.938         -0.032          0.033
+  Los Angeles  3         43     0.023                 0.062               0.995                      1.746                       0.847         -0.290          0.291
+  Los Angeles  4         43     0.140                 0.236               0.955                      2.262                       0.810         -0.801          0.812
+  Los Angeles  5         43     0.186                 0.425               0.890                      2.989                       0.713         -1.731          1.771
+  Los Angeles  6         43     0.186                 0.605               0.786                      2.808                       0.703         -2.526          2.604
+  Los Angeles  7         43     0.209                 0.734               0.609                      1.435                       0.567         -3.646          3.806
+  Los Angeles  8         43     0.186                 0.891               0.599                      0.631                       0.569         -5.162          5.466
+    San Diego  1         43     0.000                 0.000               1.096                      1.143                       1.086         -0.000          0.000
+    San Diego  2         43     0.000                 0.001               1.162                      1.270                       1.002         -0.045          0.045
+    San Diego  3         43     0.024                 0.064               1.079                      1.498                       0.921         -0.325          0.326
+    San Diego  4         43     0.095                 0.243               1.067                      1.995                       1.027         -0.885          0.894
+    San Diego  5         43     0.071                 0.442               0.960                      2.234                       0.749         -2.122          2.164
+    San Diego  6         43     0.071                 0.617               1.186                      2.886                       0.882         -2.878          2.974
+    San Diego  7         43     0.167                 0.770               0.831                      3.612                       0.763         -4.262          4.462
+    San Diego  8         43     0.119                 0.941               0.864                      1.057                       0.672         -5.952          6.340
+San Francisco  1         43     0.000                 0.000               0.956                      0.909                       0.969         -0.000          0.000
+San Francisco  2         43     0.000                 0.001               0.924                      0.910                       0.930         -0.052          0.052
+San Francisco  3         43     0.070                 0.063               0.883                      0.974                       0.850         -0.448          0.451
+San Francisco  4         43     0.070                 0.235               0.852                      0.895                       0.840         -1.094          1.106
+San Francisco  5         43     0.163                 0.432               0.829                      1.134                       0.789         -1.775          1.801
+San Francisco  6         43     0.163                 0.612               0.786                      1.195                       0.751         -2.850          2.899
+San Francisco  7         43     0.163                 0.797               1.036                      1.377                       0.847         -3.601          3.740
+San Francisco  8         43     0.116                 0.979               0.642                      1.091                       0.642         -5.077          5.353
+
+Wholly future weeks (week 1 = first week beginning after the origin):
+       county  future_week  n  inside  coverage  env_rel_width_median  P0_mae
+  Los Angeles            1 43       0     0.000                 0.001  64.171
+  Los Angeles            2 43       1     0.023                 0.062 125.048
+  Los Angeles            3 43       6     0.140                 0.236 220.526
+  Los Angeles            4 43       8     0.186                 0.425 346.645
+  Los Angeles            5 43       8     0.186                 0.605 461.765
+  Los Angeles            6 43       9     0.209                 0.734 514.497
+  Los Angeles            7 43       8     0.186                 0.891 496.183
+    San Diego            1 42       0     0.000                 0.001  14.533
+    San Diego            2 42       1     0.024                 0.064  25.055
+    San Diego            3 42       4     0.095                 0.243  43.453
+    San Diego            4 42       3     0.071                 0.441  67.582
+    San Diego            5 42       3     0.071                 0.604  90.821
+    San Diego            6 42       7     0.167                 0.764 103.674
+    San Diego            7 41       5     0.122                 0.941 106.446
+San Francisco            1 43       0     0.000                 0.001   2.098
+San Francisco            2 43       3     0.070                 0.063   3.672
+San Francisco            3 43       3     0.070                 0.235   6.425
+San Francisco            4 43       7     0.163                 0.432  10.053
+San Francisco            5 43       7     0.163                 0.612  13.459
+San Francisco            6 43       7     0.163                 0.797  14.917
+San Francisco            7 43       5     0.116                 0.979  14.504
+
+Separation from P0 (median first week ahead reaching 1, 5, 10 %):
+       county scenario  n  median_first_h_1pct  median_first_h_5pct  median_first_h_10pct  n_never_1pct  n_never_5pct  n_never_10pct  median_pct_at_h8
+  Los Angeles       P1 43                  3.0                  4.0                   4.0             0             0              0        -37.512947
+  Los Angeles       P2 43                  3.0                  4.0                   4.0             0             0              0         52.270335
+  Los Angeles       P3 43                  4.0                  6.0                   7.0             5            21             29         -5.162345
+  Los Angeles       P4 43                  4.0                  6.0                   7.0             5            19             27          5.465753
+    San Diego       P1 43                  3.0                  4.0                   4.0             0             0              0        -38.890634
+    San Diego       P2 43                  3.0                  4.0                   4.0             0             0              0         54.866148
+    San Diego       P3 43                  4.0                  6.0                   7.0             5            18             25         -5.951529
+    San Diego       P4 43                  4.0                  6.0                   7.0             5            16             25          6.340238
+San Francisco       P1 43                  3.0                  4.0                   4.0             0             0              0        -38.418120
+San Francisco       P2 43                  3.0                  4.0                   4.0             0             0              0         56.058504
+San Francisco       P3 43                  4.0                  5.0                   6.0             5            21             25         -5.076917
+San Francisco       P4 43                  4.0                  5.0                   6.0             5            20             25          5.353277
+
+Phase 18 hindsight scenarios, separation from S0:
+       county      period scenario first_week_1pct first_week_5pct first_week_10pct  max_abs_pct   max_week  pct_total_admissions
+  Los Angeles   behaviour       B0      2020-10-10      2020-10-17       2020-10-31         64.1 2021-01-02                  54.6
+  Los Angeles   behaviour       B1      2020-10-31      2020-11-28       2021-01-02         22.4 2021-03-27                  10.2
+  Los Angeles vaccination       V0      2021-01-30      2021-02-20       2021-03-06       7051.8 2021-07-17                 208.7
+  Los Angeles vaccination       V1      2021-03-13      2021-03-27       2021-04-03        -92.6 2021-11-27                  -9.0
+  Los Angeles vaccination       V2      2021-01-02      2021-01-30       2021-02-13        -67.3 2021-08-14                 -12.4
+    San Diego   behaviour       B0      2020-10-10      2020-10-17       2020-10-24         73.3 2021-03-27                  50.2
+    San Diego   behaviour       B1      2020-10-31      2020-11-28       2021-01-02         24.4 2021-03-27                   9.8
+    San Diego vaccination       V0      2021-01-30      2021-02-20       2021-03-06       8424.6 2021-07-10                 312.4
+    San Diego vaccination       V1      2021-03-27      2021-04-03       2021-04-10        -91.0 2021-10-09                 -21.4
+    San Diego vaccination       V2      2021-01-02      2021-01-23       2021-02-06        -72.3 2021-07-31                 -22.8
+San Francisco   behaviour       B0      2020-10-10      2020-10-17       2020-10-31         95.3 2021-03-27                  36.2
+San Francisco   behaviour       B1      2020-10-31      2020-12-12       2021-02-13         20.0 2021-03-27                   6.9
+San Francisco vaccination       V0      2021-01-30      2021-02-20       2021-03-06      39908.5 2021-06-26                 579.8
+San Francisco vaccination       V2      2021-01-02      2021-01-23       2021-02-06        -85.3 2021-07-10                 -37.5
+
+Saved to V5_IGE_V1\analysis\outputs\c3_scenarios/

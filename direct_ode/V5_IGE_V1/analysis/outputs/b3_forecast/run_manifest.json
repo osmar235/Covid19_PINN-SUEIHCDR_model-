@@ -1,0 +1,28 @@
+{
+  "script": "b3_forecast_paired.py",
+  "script_sha256": "4e67951fbd170ba67ffe8812081328aaec5f9539da845b8508f7dad843d14c90",
+  "command": "C:\\Users\\osmar\\projects\\.venv\\Scripts\\python.exe V5_IGE_V1\\analysis\\b3_forecast_paired.py --out V5_IGE_V1\\analysis\\outputs\\b3_forecast",
+  "args": {
+    "out": "V5_IGE_V1\\analysis\\outputs\\b3_forecast",
+    "delay": 1
+  },
+  "run_utc": "2026-12-13T03:17:08.030385+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "inputs_sha256": {
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase16_layer2_c1\\forecasts_weekly.csv": "e06fe0864ccf4a6d895b3fdf24f35f392d563327c2c534982a18bde6ae157e30",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17_layer3_c1\\forecasts_weekly.csv": "91a3d0d2180d7f718744b5d44f806a2d604a4e04e46c0824b4a69d2ecafebd59",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17b_layer3b\\forecasts_weekly.csv": "db78e9eb96d5a61f282b171f1d5f0986c2f83ee2f4208fe8e75d9b7156b5968d",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase19_layer3t\\forecasts_weekly.csv": "94ddddb72410396402870d36c62de5e56631aa390fc4d0dce7edb19494a36ecd",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\V5_IGE_V1\\analysis\\v5_common.py": "ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1"
+  },
+  "outputs_sha256": {
+    "forecast_paired_by_origin.csv": "ed2c28df26dab036a818b47050a3fd0fe92325f09c137ab14b6df328b67767e5",
+    "forecast_summary_by_county_lead_wave.csv": "8779ec162d10bd54f771b9079e91ad0c1469abec59c5505c473e17e78702e802",
+    "future_week_calendar_exceptions.csv": "80e77c1bcfc966211248120b271eb46d8d6ca7b6db94951d61d2fad7cd2f958e",
+    "historical_interval_check.csv": "be0bc2e4536919bba0e870cdb35b4645e48079a43c725a660e4f06337be247f6"
+  }
+}

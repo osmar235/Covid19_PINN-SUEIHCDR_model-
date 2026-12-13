@@ -1,0 +1,15 @@
+validation dates per county: {'Los Angeles': 21, 'San Diego': 21, 'San Francisco': 21}
+
+Mean absolute difference with donor estimates (pp) and paired reduction L3 to L3B (block 4 interval):
+       county       era  n_dates  L2_mean_abs_pp  L3_mean_abs_pp  L3B_mean_abs_pp  L3B_median_abs_pp  L3B_mean_signed_pp  L3_to_L3B_mean_reduction_pp  L3_to_L3B_red_lo_b4  L3_to_L3B_red_hi_b4  L3_to_L3B_relative_reduction  L3_n_band_asym  L3B_n_band_asym
+  Los Angeles       all       21           45.39           44.90             7.94               8.52                6.27                        36.96                32.86                44.68                          0.82               0               20
+  Los Angeles 2020_2021       17           46.94           46.94             7.77               8.52                7.77                        39.16                32.45                45.34                          0.83               0               17
+  Los Angeles      2022        4           38.82           36.25             8.66               8.77               -0.11                        27.59                  NaN                  NaN                          0.76               0                3
+    San Diego       all       21           24.99           22.86             3.16               1.52               -0.93                        19.70                17.22                26.78                          0.86               6               19
+    San Diego 2020_2021       17           23.42           23.42             1.54               1.37                0.80                        21.88                16.97                26.78                          0.93               4               17
+    San Diego      2022        4           31.66           20.46            10.03               8.49               -8.30                        10.43                  NaN                  NaN                          0.51               2                2
+San Francisco       all       21           15.86           15.33             6.21               2.67               -2.35                         9.12                 3.42                16.22                          0.59              17               17
+San Francisco 2020_2021       17           17.29           17.29             2.38               1.92                2.38                        14.90                12.85                16.86                          0.86              13               17
+San Francisco      2022        4            9.79            7.00            22.48              22.50              -22.48                       -15.48                  NaN                  NaN                         -2.21               4                0
+
+Saved to V5_IGE_V1\analysis\outputs\b5_serology/

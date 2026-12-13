@@ -1,0 +1,45 @@
+benchmark ARIMA_ADM in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark ARIMA_ADM in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark ARIMA_ADM in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+calendar exceptions (wholly future leads not 2, 3, 4): [('San Diego', datetime.date(2021, 5, 22), (3, 4))]
+
+All origins, model minus ARIMA, block 4 interval:
+model        county         set   n  mae_model  mae_bench  skill  wins  ties  losses  mean_diff  diff_lo_b4  diff_hi_b4  top10_share_model_error
+   L2   Los Angeles future_h2_4 114     84.082     90.269  0.069    54     0      60     -6.187     -39.732      23.181                    0.395
+   L2   Los Angeles   hist_h1_3 114     64.389     61.366 -0.049    52     0      62      3.023     -20.312      22.700                    0.349
+   L2     San Diego future_h2_4 109     22.425     23.375  0.041    67     0      42     -0.950      -9.145       6.419                    0.494
+   L2     San Diego   hist_h1_3 110     16.683     16.038 -0.040    62     0      48      0.645      -4.971       6.573                    0.484
+   L2 San Francisco future_h2_4 114      5.443      4.068 -0.338    59     0      55      1.374      -0.557       2.962                    0.490
+   L2 San Francisco   hist_h1_3 114      3.475      2.987 -0.164    65     0      49      0.489      -0.626       1.377                    0.441
+   L3   Los Angeles future_h2_4 114    158.598     90.269 -0.757    63     0      51     68.328     -30.416     144.105                    0.737
+   L3   Los Angeles   hist_h1_3 114     96.961     61.366 -0.580    59     0      55     35.595     -18.209      86.239                    0.693
+   L3     San Diego future_h2_4 109     38.448     23.375 -0.645    59     0      50     15.073      -4.844      37.063                    0.635
+   L3     San Diego   hist_h1_3 110     25.015     16.038 -0.560    57     0      53      8.977      -3.156      23.086                    0.603
+   L3 San Francisco future_h2_4 114      7.625      4.068 -0.874    55     0      59      3.556       0.082       6.561                    0.601
+   L3 San Francisco   hist_h1_3 114      4.257      2.987 -0.425    60     0      54      1.271      -0.376       2.611                    0.530
+  L3B   Los Angeles future_h2_4 114    251.745     90.269 -1.789    57     0      57    161.476      -8.145     332.879                    0.792
+  L3B   Los Angeles   hist_h1_3 114    134.726     61.366 -1.195    60     0      54     73.360     -11.631     178.460                    0.759
+  L3B     San Diego future_h2_4 109     47.868     23.375 -1.048    59     0      50     24.493      -3.633      61.803                    0.697
+  L3B     San Diego   hist_h1_3 110     28.141     16.038 -0.755    60     0      50     12.103      -2.888      32.719                    0.654
+  L3B San Francisco future_h2_4 114      8.470      4.068 -1.082    56     0      58      4.402       0.218       8.525                    0.645
+  L3B San Francisco   hist_h1_3 114      4.452      2.987 -0.491    61     0      53      1.465      -0.292       3.078                    0.551
+  L3T   Los Angeles future_h2_4 114    227.640     90.269 -1.522    58     0      56    137.371     -24.754     299.914                    0.821
+  L3T   Los Angeles   hist_h1_3 114    119.273     61.366 -0.944    56     0      58     57.906     -22.560     153.204                    0.786
+  L3T     San Diego future_h2_4 109     35.313     23.375 -0.511    66     0      43     11.938      -9.144      36.274                    0.726
+  L3T     San Diego   hist_h1_3 110     20.369     16.038 -0.270    69     0      41      4.332      -6.593      16.186                    0.659
+  L3T San Francisco future_h2_4 114      7.339      4.068 -0.804    61     0      53      3.270      -0.002       5.991                    0.597
+  L3T San Francisco   hist_h1_3 114      3.822      2.987 -0.280    62     0      52      0.835      -0.486       1.948                    0.473
+
+Historical check (L3B minus ARIMA, seed 20261012):
+model benchmark        county   n  mean_diff  ci_lo_seed20261012  ci_hi_seed20261012
+  L3B     ARIMA   Los Angeles 114      73.36               -9.26              187.50
+  L3B     ARIMA     San Diego 110      12.10               -2.98               35.19
+  L3B     ARIMA San Francisco 114       1.47               -0.25                3.23
+
+Saved to V5_IGE_V1\analysis\outputs\b3_forecast/

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this version of the research software and accompanying data; cite the versioned repository release."
 title: "COVID19 direct ODE reproducibility release"
 type: software
-version: 1.2.0
+version: 1.3.0
 authors:
   - family-names: "Pinto Neto"
     given-names: "Osmar"
@@ -10,16 +10,15 @@ authors:
   - family-names: "Romero"
     given-names: "Devan R"
     affiliation: "California State University San Marcos"
-abstract: "Exact direct-ODE workflow, aggregate surveillance snapshots, saved fits, and reproducible analyses supporting a retrospective multiwave COVID-19 model case study. Code is MIT licensed; third-party data retain provider terms."
+abstract: "Exact direct-ODE workflow, aggregate surveillance snapshots, saved fits, and reproducible analyses supporting a multiwave COVID-19 SUEIHCDR model study, including the summary analyses of version 1.3.0 (fit, paired forecasts, serology and full-span reconstruction). Code is MIT licensed; third-party data retain provider terms."
 keywords:
   - COVID-19
   - epidemic modelling
   - serology
+  - immune escape
   - reproducibility
   - SUEIHCDR
 
 repository-code: "https://github.com/osmar235/Covid19_PINN-SUEIHCDR_model-"
-url: "https://github.com/osmar235/Covid19_PINN-SUEIHCDR_model-/releases/tag/ode-v1.2.0"
-date-released: "2026-11-20"
-
-doi: 10.5281/zenodo.24405927
+url: "https://github.com/osmar235/Covid19_PINN-SUEIHCDR_model-/releases/tag/ode-v1.3.0"
+date-released: "2026-12-13"

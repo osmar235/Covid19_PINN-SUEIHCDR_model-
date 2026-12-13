@@ -1,0 +1,23 @@
+{
+  "script": "b5_serology_effect.py",
+  "script_sha256": "4331f4c9a014d1edf4cf81bcce491366785fcf7689104e1144709be3b5f1aa7c",
+  "command": "C:\\Users\\osmar\\projects\\.venv\\Scripts\\python.exe V5_IGE_V1\\analysis\\b5_serology_effect.py --out V5_IGE_V1\\analysis\\outputs\\b5_serology",
+  "args": {
+    "out": "V5_IGE_V1\\analysis\\outputs\\b5_serology",
+    "check": "phase17b_serology_c1/serology_check.csv"
+  },
+  "run_utc": "2026-12-13T03:17:09.606491+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "inputs_sha256": {
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17b_serology_c1\\serology_check.csv": "eae5507b264659100cf197029e53334dd09be75fdbb02ae515f45e6c86e594ad",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\V5_IGE_V1\\analysis\\v5_common.py": "ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1"
+  },
+  "outputs_sha256": {
+    "serology_effect_summary.csv": "f189b85e5fbbea1135759869949ba9a7941c9e389edca732453e577f30b835d1",
+    "serology_paired_dates.csv": "35d2707ce75935956eddd55e97e7f1aa3ef18630689b5f66f83fe699cd84532f"
+  }
+}

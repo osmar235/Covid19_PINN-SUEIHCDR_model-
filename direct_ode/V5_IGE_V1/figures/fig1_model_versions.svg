@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="470" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 470" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="470"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-470)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="15" y="452" style="font-family: Arial; font-weight: bold; font-size: 11px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,904) scale(1,-1)">A  Extended SUEIHCDR transmission and observation model</text>
+			<rect x="25" y="300" width="76" height="43" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="37.742431640625" y="324.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,649) scale(1,-1)">Susceptible</text>
+			<text x="59.99853515625" y="312.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,625) scale(1,-1)">S</text>
+			<rect x="159" y="300" width="65" height="43" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="172.744140625" y="324.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,649) scale(1,-1)">Exposed</text>
+			<text x="188.49853515625" y="312.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,625) scale(1,-1)">E</text>
+			<rect x="283" y="300" width="65" height="43" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="294.248046875" y="324.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,649) scale(1,-1)">Infectious</text>
+			<text x="314.249755859375" y="312.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,625) scale(1,-1)">I</text>
+			<rect x="403" y="291" width="82" height="61" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="420.988037109375" y="324.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,649) scale(1,-1)">Recovered</text>
+			<text x="417.740478515625" y="312.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,625) scale(1,-1)">Rpre  R1  R2</text>
+			<rect x="18" y="384" width="90" height="39" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(90%,94%,97%); fill-rule: evenodd;"/>
+			<text x="24.235839843749993" y="406.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,813) scale(1,-1)">Vaccine protected</text>
+			<text x="57.500244140625" y="394.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,789) scale(1,-1)">Uv</text>
+			<rect x="18" y="213" width="90" height="39" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(90%,95%,93%); fill-rule: evenodd;"/>
+			<text x="19.241455078124993" y="235.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,471) scale(1,-1)">Behaviour protected</text>
+			<text x="57.24755859375" y="223.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,447) scale(1,-1)">Ub</text>
+			<path d="M 101,322 L 159,322 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="159 322, 155.0509 324.1574, 155.0509 319.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="115.1015625" y="327.0" style="font-family: Arial; font-size: 8px;fill: rgb(43%,43%,43%); stroke:none;" transform="translate(0,654) scale(1,-1)">infection</text>
+			<path d="M 224,322 L 283,322 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="283 322, 279.0509 324.1574, 279.0509 319.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="232.599609375" y="327.0" style="font-family: Arial; font-size: 8px;fill: rgb(43%,43%,43%); stroke:none;" transform="translate(0,654) scale(1,-1)">progression</text>
+			<path d="M 348,322 L 403,322 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="403 322, 399.0509 324.1574, 399.0509 319.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="362.826171875" y="327.0" style="font-family: Arial; font-size: 8px;fill: rgb(43%,43%,43%); stroke:none;" transform="translate(0,654) scale(1,-1)">outflow</text>
+			<path d="M 45,343 L 45,384 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="45 384, 42.84259 380.0509, 47.15741 380.0509" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="13" y="362" style="font-family: Arial; font-size: 7.7px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,724) scale(1,-1)">doses</text>
+			<path d="M 83,384 L 83,343 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="83 343, 85.15741 346.9491, 80.84259 346.9491" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="91" y="362" style="font-family: Arial; font-size: 7.7px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,724) scale(1,-1)">waning</text>
+			<path d="M 45,300 L 45,252 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="45 252, 47.15741 255.9491, 42.84259 255.9491" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="5" y="275" style="font-family: Arial; font-size: 7.7px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,550) scale(1,-1)">risk signal</text>
+			<path d="M 83,252 L 83,300 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="83 300, 80.84259 296.0509, 85.15741 296.0509" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<text x="91" y="275" style="font-family: Arial; font-size: 7.7px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,550) scale(1,-1)">relaxation</text>
+			<path d="M 108,399 L 180,343 Z" style="stroke: rgb(0%,44%,69%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="180 343, 178.2073 347.1275, 175.5582 343.7216" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,44%,69%); fill-rule: evenodd;"/>
+			<text x="147.1015625" y="375.0" style="font-family: Arial; font-size: 8px;fill: rgb(0%,44%,69%); stroke:none;" transform="translate(0,750) scale(1,-1)">escape</text>
+			<path d="M 444,352 L 444,399 Z" style="stroke: rgb(0%,44%,69%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 444,399 L 204,399 Z" style="stroke: rgb(0%,44%,69%); stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 204,399 L 204,343 Z" style="stroke: rgb(0%,44%,69%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="204 343, 206.1574 346.9491, 201.8426 346.9491" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,44%,69%); fill-rule: evenodd;"/>
+			<text x="264.4735107421875" y="405" style="font-family: Arial; font-size: 8.3px;fill: rgb(0%,44%,69%); stroke:none;" transform="translate(0,810) scale(1,-1)">variant dependent reinfection</text>
+			<rect x="152" y="216" width="104" height="37" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(98%,95%,91%); fill-rule: evenodd;"/>
+			<text x="170.485107421875" y="237.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,475) scale(1,-1)">Reported cases</text>
+			<text x="175.736572265625" y="225.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,451) scale(1,-1)">ascertainment</text>
+			<rect x="294" y="216" width="100" height="37" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(98%,95%,91%); fill-rule: evenodd;"/>
+			<text x="318.494140625" y="237.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,475) scale(1,-1)">Admissions</text>
+			<text x="310.485107421875" y="225.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,451) scale(1,-1)">infection severity</text>
+			<path d="M 253,318 L 211,253 Z" style="stroke: rgb(83%,36%,0%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<polygon points="211 253, 214.9553 255.1461, 211.3312 257.4878" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(83%,36%,0%); fill-rule: evenodd;"/>
+			<path d="M 375,318 L 345,253 Z" style="stroke: rgb(83%,36%,0%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<polygon points="345 253, 348.6138 255.6816, 344.6961 257.4897" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(83%,36%,0%); fill-rule: evenodd;"/>
+			<rect x="404" y="216" width="88" height="37" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(95%,93%,97%); fill-rule: evenodd;"/>
+			<text x="414.74658203125" y="237.5" style="font-family: Arial; font-weight: bold; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,475) scale(1,-1)">Donor serology</text>
+			<text x="425.7373046875" y="225.5" style="font-family: Arial; font-size: 9px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,451) scale(1,-1)">never fitted</text>
+			<path d="M 448,291 L 448,253 Z" style="stroke: rgb(52%,34%,63%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<text x="452" y="268" style="font-family: Arial; font-size: 7.4px;fill: rgb(52%,34%,63%); stroke:none;" transform="translate(0,536) scale(1,-1)">ever infected</text>
+			<text x="130.81772460937503" y="196" style="font-family: Arial; font-size: 8.2px;fill: rgb(43%,43%,43%); stroke:none;" transform="translate(0,392) scale(1,-1)">Solid arrows show state flows; dashed arrows show observations.</text>
+			<text x="15" y="170" style="font-family: Arial; font-weight: bold; font-size: 11px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,340) scale(1,-1)">B  Nested versions, each fitted at 114 weekly origins per county</text>
+			<rect x="15" y="98" width="104" height="50" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="61.98193359375" y="132.0" style="font-family: Arial; font-weight: bold; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,264) scale(1,-1)">L2</text>
+			<text x="37.118359375" y="120.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,240) scale(1,-1)">vaccination and</text>
+			<text x="36.6396484375" y="108.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,216) scale(1,-1)">behaviour pools</text>
+			<path d="M 119,123 L 137,123 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="137 123, 133.0509 125.1574, 133.0509 120.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="137" y="98" width="104" height="50" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="183.98193359375" y="132.0" style="font-family: Arial; font-weight: bold; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,264) scale(1,-1)">L3</text>
+			<text x="172.387890625" y="120.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,240) scale(1,-1)">+ variant</text>
+			<text x="158.645947265625" y="108.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,216) scale(1,-1)">immune escape</text>
+			<path d="M 241,123 L 259,123 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="259 123, 255.0509 125.1574, 255.0509 120.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="259" y="98" width="104" height="50" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(93%,95%,98%); fill-rule: evenodd;"/>
+			<text x="302.876611328125" y="132.0" style="font-family: Arial; font-weight: bold; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,264) scale(1,-1)">L3B</text>
+			<text x="273.116748046875" y="120.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,240) scale(1,-1)">+ serology informed</text>
+			<text x="265.600146484375" y="108.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,216) scale(1,-1)">ascertainment (primary)</text>
+			<path d="M 363,123 L 381,123 Z" style="stroke: rgb(43%,43%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="381 123, 377.0509 125.1574, 377.0509 120.8426" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="381" y="98" width="104" height="50" rx="5" ry="5" style="stroke: rgb(65%,70%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="425.355322265625" y="132.0" style="font-family: Arial; font-weight: bold; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,264) scale(1,-1)">L3T</text>
+			<text x="404.195458984375" y="120.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,240) scale(1,-1)">+ testing linked</text>
+			<text x="405.992724609375" y="108.0" style="font-family: Arial; font-size: 8.6px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,216) scale(1,-1)">ascertainment</text>
+			<text x="15" y="72" style="font-family: Arial; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,144) scale(1,-1)">Evaluated for: fit to cases and admissions  |  agreement with donor serology  |  short term admissions</text>
+			<text x="15" y="58" style="font-family: Arial; font-size: 8.5px;fill: rgb(14%,14%,14%); stroke:none;" transform="translate(0,116) scale(1,-1)">forecasts against ARIMA and persistence  |  continuous reconstruction  |  conditional vaccination scenarios</text>
+			<text x="42.42958984375002" y="28" style="font-family: Arial; font-size: 8.1px;fill: rgb(43%,43%,43%); stroke:none;" transform="translate(0,56) scale(1,-1)">56 day estimation windows, October 2020 to December 2022; San Diego, Los Angeles and San Francisco counties.</text>
+		</g>
+	</g>
+</svg>

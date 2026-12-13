@@ -1,0 +1,39 @@
+{
+  "fits": "phase17b_layer3b",
+  "model": "L3B",
+  "delay": 1,
+  "span": {
+    "San Diego": {
+      "first_w0": "2020-08-08",
+      "last_w0": "2022-10-08",
+      "path_start": "2020-08-08",
+      "path_end": "2022-10-14",
+      "n_weeks": 114,
+      "first_origin": "2020-10-03",
+      "last_origin": "2022-12-03"
+    },
+    "Los Angeles": {
+      "first_w0": "2020-08-08",
+      "last_w0": "2022-10-08",
+      "path_start": "2020-08-08",
+      "path_end": "2022-10-14",
+      "n_weeks": 114,
+      "first_origin": "2020-10-03",
+      "last_origin": "2022-12-03"
+    },
+    "San Francisco": {
+      "first_w0": "2020-08-08",
+      "last_w0": "2022-10-08",
+      "path_start": "2020-08-08",
+      "path_end": "2022-10-14",
+      "n_weeks": 114,
+      "first_origin": "2020-10-03",
+      "last_origin": "2022-12-03"
+    }
+  },
+  "stitch_check": {
+    "max_rel_state": 4.894297813475947e-07,
+    "max_rel_adm": 8.5635903218979e-06,
+    "inputs_match_all": true
+  }
+}

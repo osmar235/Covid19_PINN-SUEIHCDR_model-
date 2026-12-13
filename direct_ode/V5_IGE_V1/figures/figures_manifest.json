@@ -1,0 +1,24 @@
+{
+  "script": "make_figures_v5.py",
+  "script_sha256": "3ef576048371f1d0891326251a62d19727f72bd43fa086edf965cd0eef8a0ae6",
+  "run_utc": "2026-12-13T03:41:00.722392+00:00",
+  "python": "3.14.3",
+  "fonts": [
+    "C:\\Windows\\Fonts\\arial.ttf",
+    "C:\\Windows\\Fonts\\arialbd.ttf"
+  ],
+  "outputs_sha256": {
+    "fig1_model_versions.pdf": "376a949e2cb1d13e66f962ff27aa923fbfadd441e3f88790a61e5ae762106b61",
+    "fig1_model_versions.svg": "f5d02f434e504dce53b89de027146e0fa49c2d6d8e4dfb8ee9caa213a41acec5",
+    "fig2_fit.pdf": "6adaf690541aa8b98ce87a0ba0271e32189004ea1075f839354c6c05c83f183e",
+    "fig2_fit.svg": "c9e5742e4946fb718523aa14a5425f76cf17a4b03854844ffd83ef0ce2bf32a7",
+    "fig3_serology.pdf": "f01d5ae88c2099c371cc96ca37418534c575202db049123b7d5d38eb80686c2c",
+    "fig3_serology.svg": "25b57f52997e2ba6d30a800eec37d4816456c39f0ca36e08a950f3b6fe2d0c74",
+    "fig4_forecast.pdf": "32af32d0569c668438d67e6dc7eba188f31c2670aea19a7f987c2c10debba6f6",
+    "fig4_forecast.svg": "93f3230401bb9e71e07882ab5f04615c89b63da3d3b70ea0ea8cde921f3df34d",
+    "fig5_reconstruction.pdf": "bc5797b6b9e050a4584171d6afbdc4799013eb163870a028b226bbabe766d9dd",
+    "fig5_reconstruction.svg": "5de84ffc2cc289c25bc99eb4ed6979aa9428d432050ae7d80e8c60c9e8c14f24",
+    "fig6_vaccination.pdf": "9260495b0f2589e231bea84a65b8ea1ad70288caf971fd381ef2b94ee6ee4dee",
+    "fig6_vaccination.svg": "0817c2ce1b4eb7d57856fd144aacf1bb7e392c971498679df0be1173b253fff1"
+  }
+}

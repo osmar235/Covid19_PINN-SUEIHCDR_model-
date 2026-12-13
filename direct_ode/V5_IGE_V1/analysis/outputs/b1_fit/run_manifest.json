@@ -1,0 +1,38 @@
+{
+  "script": "b1_fit_quality.py",
+  "script_sha256": "0ac7a38526671e4208609068f49e11fa25aa6d511677d2990b14a57e70d24a15",
+  "command": "C:\\Users\\osmar\\projects\\.venv\\Scripts\\python.exe V5_IGE_V1\\analysis\\b1_fit_quality.py --out V5_IGE_V1\\analysis\\outputs\\b1_fit",
+  "args": {
+    "out": "V5_IGE_V1\\analysis\\outputs\\b1_fit",
+    "adm_dir": "phase15_admissions",
+    "vax": "data_epi/statewide-covid-19-vaccines-administered-by-county-booster-metric-archived.csv",
+    "counties": "San Diego,Los Angeles,San Francisco",
+    "max_origins": 0
+  },
+  "run_utc": "2026-12-13T03:16:05.604729+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "inputs_sha256": {
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\covid_confirmed_usafacts.csv": "f811f1049a82efeb226e1d195820ea4043bd85d6b4ff411d5ca373572b2bb0ce",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\covid_county_population_usafacts.csv": "0cd6ae478d351280ca30683e314816be8a6c7aed8db6042e19172c249de7c1d7",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\data_epi\\statewide-covid-19-vaccines-administered-by-county-booster-metric-archived.csv": "fcf47d83dc412e59444bf74008727c0e3482ef8befad892b3752a1f7f9a0058a",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase15_admissions\\weekly_LosAngeles.csv": "5e85499f011037e485da782ae218ac541aabfc609e8a2e3c6819fae233fe4590",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase15_admissions\\weekly_SanDiego.csv": "9727f82469eb279b4424de2f2a12e790f8887004194bc0c4454bf4aa51813ecb",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase15_admissions\\weekly_SanFrancisco.csv": "c8a2f12da08a6cb2894f63a6d221be929f9ffb3ea29269290197c4376c8bad7e",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase16_layer2_c1\\trajectories.csv": "8b3aa3b7df00c5379d73ddb41b2bbf883247276e42bf6bc75353137d147e410c",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17_layer3_c1\\trajectories.csv": "ba6143ab25ea8159d12d267e67dd81d9328329c98d7f8716f9119c5d72e4d301",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase17b_layer3b\\trajectories.csv": "74cf45bc078915b574c96969cf9117d19ff05537be3dfb3f1a5e680635643b60",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase19_layer3t\\trajectories.csv": "a65907ffcb0868b61bc8b7d1090bfdf5c123d017fb80880686c83f8d4c6a3a79",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\V5_IGE_V1\\analysis\\v5_common.py": "ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1"
+  },
+  "outputs_sha256": {
+    "fit_end_of_window_series.csv": "764a5776c3114ac13532ae0e5658c429ba4908f818233662c88f6c8c37cba2e6",
+    "fit_incremental_comparison.csv": "bb028799568d1c0c03730915fa5928b070405c33e1b76ee60b60c9887379a46a",
+    "fit_metrics_by_origin.csv": "4145c62eccc56318d1252156d3a21e878d7e1564d3af0879b0e76462d02a8e75",
+    "fit_summary_by_origin.csv": "beb1001a78213f392ba073816e9932986f5b8148956e85f079d4d1a036cbb3aa",
+    "fit_summary_end_of_window.csv": "dae70d9a28aea26c1be2af2fc8254ec50889fa316638fd4bc6ca8f695593d958"
+  }
+}

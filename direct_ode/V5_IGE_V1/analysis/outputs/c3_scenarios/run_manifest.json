@@ -1,0 +1,31 @@
+{
+  "script": "c3_scenario_diagnostics.py",
+  "script_sha256": "bffa15f0915116a641484c62fce659edf85ed60760dd066b411e384bc6b0aeaa",
+  "command": "C:\\Users\\osmar\\projects\\.venv\\Scripts\\python.exe V5_IGE_V1\\analysis\\c3_scenario_diagnostics.py --out V5_IGE_V1\\analysis\\outputs\\c3_scenarios",
+  "args": {
+    "out": "V5_IGE_V1\\analysis\\outputs\\c3_scenarios",
+    "proj": "phase18b_projections_v2/projections_weekly.csv",
+    "daily": "phase18_scenarios/scenario_daily.csv",
+    "model": "L3B",
+    "delay": 1
+  },
+  "run_utc": "2026-12-13T03:17:17.251014+00:00",
+  "python": "3.14.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.3",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "inputs_sha256": {
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase18_scenarios\\scenario_daily.csv": "5b36b0682a6f951a2b07951b900d7f7b2258492ae806f8d0ad54b536901e1511",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\phase18b_projections_v2\\projections_weekly.csv": "81ba6f1cd520f3436e4a761e0a88781f8c7c2cc6787fdbe1df252e09f3248128",
+    "C:\\Users\\osmar\\projects\\Covid19_PINN-SUEIHCDR_model-\\V5_IGE_V1\\analysis\\v5_common.py": "ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1"
+  },
+  "outputs_sha256": {
+    "hindsight_separation.csv": "e31a11746b3fd2d0e75fb9367ff16599478c4641c82e84c35694a16d267db2ce",
+    "projection_envelope_by_future_week.csv": "8c8411eb99a77de18b63a3737a4d11846c12876eedbd33c0c2fe68ca226618b5",
+    "projection_envelope_by_lead.csv": "70f7f443ef2d42b5abffeb765ecae6ec402be4a1dbec6a374c32fbdee2af986c",
+    "projection_envelope_by_origin_week.csv": "930fa5855e943de6b02a80961f571e94ead4c6161f7ed47a177f3b941b4266a6",
+    "projection_separation_by_origin.csv": "bce4106f0b23ff849815f33cdcbd11a52387d10a896628310d0223e9c1b131c5",
+    "projection_separation_summary.csv": "69d95a46da70a685750c7002b95ea75a88605f7026133292de17390ee0e815ea"
+  }
+}

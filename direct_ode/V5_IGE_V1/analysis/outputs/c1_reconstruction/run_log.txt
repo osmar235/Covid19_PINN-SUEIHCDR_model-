@@ -1,0 +1,35 @@
+San Diego: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.210, max population error 1.22e-15 (2 s)
+Los Angeles: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.325, max population error 8.88e-16 (2 s)
+San Francisco: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.334, max population error 1.89e-15 (2 s)
+
+By period:
+       county       period  n_weeks  ratio obs_peak_week model_peak_week  peak_shift_days  obs_peak  model_peak
+    San Diego P1_FirstWave        8  0.898    2020-08-30      2020-08-23               -7    24.286      20.925
+    San Diego  P2_Winter20       26  1.060    2021-01-03      2021-01-10                7   156.857     190.335
+    San Diego     P3_Delta       34  0.943    2021-08-15      2021-08-08               -7    71.429      70.175
+    San Diego   P4_Omicron       21  0.944    2022-01-09      2022-01-09                0   157.143     176.180
+    San Diego   P5_BA2_BA5       23  2.284    2022-07-17      2022-07-31               14    64.429     139.944
+    San Diego    full span      112  1.210    2022-01-09      2021-01-10             -364   157.143     190.335
+  Los Angeles P1_FirstWave        8  0.873    2020-08-09      2020-08-09                0   130.857     138.105
+  Los Angeles  P2_Winter20       26  1.271    2021-01-03      2021-01-03                0   819.714    1085.361
+  Los Angeles     P3_Delta       35  0.597    2021-08-08      2021-08-01               -7   191.714     101.805
+  Los Angeles   P4_Omicron       21  0.644    2022-01-09      2022-01-09                0   629.286     416.186
+  Los Angeles   P5_BA2_BA5       23  3.792    2022-07-10      2022-07-31               21   160.143     656.268
+  Los Angeles    full span      113  1.325    2021-01-03      2021-01-03                0   819.714    1085.361
+San Francisco P1_FirstWave        8  0.730    2020-08-09      2020-08-09                0     5.429       5.320
+San Francisco  P2_Winter20       26  1.578    2021-01-10      2021-01-10                0    17.714      33.780
+San Francisco     P3_Delta       35  1.084    2021-08-15      2021-08-01              -14    11.714      14.010
+San Francisco   P4_Omicron       21  1.226    2022-01-16      2022-01-09               -7    32.286      37.241
+San Francisco   P5_BA2_BA5       23  1.452    2022-07-24      2022-08-07               14    16.429      24.480
+San Francisco    full span      113  1.334    2022-01-16      2022-01-09               -7    32.286      37.241
+
+Donor dates inside the span:
+                n  mean_abs_pp  within
+county                                
+Los Angeles    20     7.926517      20
+San Diego      20     2.085396      19
+San Francisco  20     6.020672      18
+
+stitch check: {"max_rel_state": 4.894297813475947e-07, "max_rel_adm": 8.5635903218979e-06, "inputs_match_all": true}
+
+Saved to V5_IGE_V1\analysis\outputs\c1_reconstruction/

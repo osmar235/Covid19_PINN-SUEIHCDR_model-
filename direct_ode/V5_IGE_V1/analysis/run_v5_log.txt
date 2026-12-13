@@ -1,0 +1,323 @@
+start Sat 12/12/2026 19:15:58.84 
+9928944dafcf0f8b1af5d77f4f95f9979d21f3ef70de4be8603c8fabb7eb2f3a V5_IGE_V1\analysis\a_reference_check.py
+0ac7a38526671e4208609068f49e11fa25aa6d511677d2990b14a57e70d24a15 V5_IGE_V1\analysis\b1_fit_quality.py
+4e67951fbd170ba67ffe8812081328aaec5f9539da845b8508f7dad843d14c90 V5_IGE_V1\analysis\b3_forecast_paired.py
+4331f4c9a014d1edf4cf81bcce491366785fcf7689104e1144709be3b5f1aa7c V5_IGE_V1\analysis\b5_serology_effect.py
+f75a79243fc44a9cb439642d71db29b6d1b699963f6e2aeb92471028306d88d7 V5_IGE_V1\analysis\c1_reconstruction_full.py
+bffa15f0915116a641484c62fce659edf85ed60760dd066b411e384bc6b0aeaa V5_IGE_V1\analysis\c3_scenario_diagnostics.py
+ea8a725f49e01bedb1bf418840566c3c0f46d662b8455ba026239999ed57bda1 V5_IGE_V1\analysis\v5_common.py
+3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]
+step A reference check 
+                            item        county  printed  recomputed  tolerance  pass
+                S4 mean error L2     San Diego   16.680   16.682619     0.0050  True
+                S4 mean error L3     San Diego   25.020   25.015045     0.0050  True
+               S4 mean error L3B     San Diego   28.140   28.141085     0.0050  True
+               S4 mean error L3T     San Diego   20.370   20.369328     0.0050  True
+         S4 mean error ARIMA_ADM     San Diego   16.040   16.037747     0.0050  True
+         S4 mean error NAIVE_ADM     San Diego   14.880   14.883550     0.0050  True
+           S4 mean error CASELAG     San Diego   20.780   20.775079     0.0050  True
+                L3B - ARIMA mean     San Diego   12.100   12.103338     0.0500  True
+                L3B - ARIMA 2.5%     San Diego   -2.980   -2.982689     0.0050  True
+               L3B - ARIMA 97.5%     San Diego   35.190   35.187093     0.0050  True
+                S4 mean error L2   Los Angeles   64.390   64.388979     0.0050  True
+                S4 mean error L3   Los Angeles   96.960   96.961491     0.0050  True
+               S4 mean error L3B   Los Angeles  134.730  134.726049     0.0050  True
+               S4 mean error L3T   Los Angeles  119.270  119.272972     0.0050  True
+         S4 mean error ARIMA_ADM   Los Angeles   61.370   61.366476     0.0050  True
+         S4 mean error NAIVE_ADM   Los Angeles   58.660   58.658730     0.0050  True
+           S4 mean error CASELAG   Los Angeles   73.350   73.345292     0.0050  True
+                L3B - ARIMA mean   Los Angeles   73.360   73.359573     0.0050  True
+                L3B - ARIMA 2.5%   Los Angeles   -9.260   -9.259303     0.0050  True
+               L3B - ARIMA 97.5%   Los Angeles  187.500  187.500401     0.0500  True
+                S4 mean error L2 San Francisco    3.480    3.475232     0.0050  True
+                S4 mean error L3 San Francisco    4.260    4.257410     0.0050  True
+               S4 mean error L3B San Francisco    4.450    4.451732     0.0050  True
+               S4 mean error L3T San Francisco    3.820    3.821880     0.0050  True
+         S4 mean error ARIMA_ADM San Francisco    2.990    2.986630     0.0050  True
+         S4 mean error NAIVE_ADM San Francisco    2.890    2.894737     0.0050  True
+           S4 mean error CASELAG San Francisco    2.340    2.344600     0.0050  True
+                L3B - ARIMA mean San Francisco    1.470    1.465102     0.0050  True
+                L3B - ARIMA 2.5% San Francisco   -0.250   -0.252520     0.0050  True
+               L3B - ARIMA 97.5% San Francisco    3.230    3.225513     0.0050  True
+         serology mean |diff| L3     San Diego    0.229    0.228553     0.0005  True
+   serology band -0.10..+0.20 L3     San Diego    6.000    6.000000     0.5000  True
+        serology mean |diff| L3B     San Diego    0.032    0.031563     0.0005  True
+  serology band -0.10..+0.20 L3B     San Diego   19.000   19.000000     0.5000  True
+        serology band +-0.05 L3B     San Diego   19.000   19.000000     0.5000  True
+        serology band +-0.10 L3B     San Diego   19.000   19.000000     0.5000  True
+         serology band +-0.05 L3     San Diego    0.000    0.000000     0.5000  True
+         serology band +-0.10 L3     San Diego    2.000    2.000000     0.5000  True
+         serology band +-0.20 L3     San Diego    6.000    6.000000     0.5000  True
+         serology mean |diff| L3   Los Angeles    0.449    0.449021     0.0005  True
+   serology band -0.10..+0.20 L3   Los Angeles    0.000    0.000000     0.5000  True
+        serology mean |diff| L3B   Los Angeles    0.079    0.079423     0.0005  True
+  serology band -0.10..+0.20 L3B   Los Angeles   20.000   20.000000     0.5000  True
+        serology band +-0.05 L3B   Los Angeles    5.000    5.000000     0.5000  True
+        serology band +-0.10 L3B   Los Angeles   15.000   15.000000     0.5000  True
+         serology band +-0.05 L3   Los Angeles    0.000    0.000000     0.5000  True
+         serology band +-0.10 L3   Los Angeles    0.000    0.000000     0.5000  True
+         serology band +-0.20 L3   Los Angeles    0.000    0.000000     0.5000  True
+         serology mean |diff| L3 San Francisco    0.153    0.153274     0.0005  True
+   serology band -0.10..+0.20 L3 San Francisco   17.000   17.000000     0.5000  True
+        serology mean |diff| L3B San Francisco    0.062    0.062107     0.0005  True
+  serology band -0.10..+0.20 L3B San Francisco   17.000   17.000000     0.5000  True
+        serology band +-0.05 L3B San Francisco   16.000   16.000000     0.5000  True
+        serology band +-0.10 L3B San Francisco   17.000   17.000000     0.5000  True
+         serology band +-0.05 L3 San Francisco    2.000    2.000000     0.5000  True
+         serology band +-0.10 L3 San Francisco    3.000    3.000000     0.5000  True
+         serology band +-0.20 L3 San Francisco   17.000   17.000000     0.5000  True
+reconstruction ratio vaccination     San Diego    1.092    1.091523     0.0005  True
+  reconstruction ratio behaviour     San Diego    1.244    1.243995     0.0005  True
+        scenario V2 % admissions     San Diego  -22.800  -22.845452     0.0500  True
+        scenario V1 % admissions     San Diego  -21.400  -21.375148     0.0500  True
+        scenario V0 % admissions     San Diego  312.400  312.401584     0.0500  True
+reconstruction ratio vaccination   Los Angeles    1.130    1.129903     0.0050  True
+  reconstruction ratio behaviour   Los Angeles    1.377    1.376734     0.0005  True
+        scenario V2 % admissions   Los Angeles  -12.400  -12.416115     0.0500  True
+        scenario V1 % admissions   Los Angeles   -9.000   -8.962187     0.0500  True
+        scenario V0 % admissions   Los Angeles  208.700  208.655924     0.0500  True
+reconstruction ratio vaccination San Francisco    1.076    1.075860     0.0005  True
+  reconstruction ratio behaviour San Francisco    2.037    2.037314     0.0005  True
+        scenario V2 % admissions San Francisco  -37.500  -37.548944     0.0500  True
+        scenario V0 % admissions San Francisco  579.800  579.803099     0.0500  True
+future weeks 1-4 inside envelope     San Diego    8.000    8.000000     0.5000  True
+         future weeks 1-4 scored     San Diego  168.000  168.000000     0.5000  True
+ future weeks 1-4 MAE status quo     San Diego   37.660   37.656004     0.0050  True
+future weeks 1-4 MAE persistence     San Diego   22.680   22.675170     0.0050  True
+future weeks 1-4 inside envelope   Los Angeles   15.000   15.000000     0.5000  True
+         future weeks 1-4 scored   Los Angeles  172.000  172.000000     0.5000  True
+ future weeks 1-4 MAE status quo   Los Angeles  189.100  189.097570     0.0500  True
+future weeks 1-4 MAE persistence   Los Angeles  100.340  100.337209     0.0050  True
+future weeks 1-4 inside envelope San Francisco   13.000   13.000000     0.5000  True
+         future weeks 1-4 scored San Francisco  172.000  172.000000     0.5000  True
+ future weeks 1-4 MAE status quo San Francisco    5.560    5.562148     0.0050  True
+future weeks 1-4 MAE persistence San Francisco    3.360    3.362957     0.0050  True
+
+83 of 83 printed values reproduced; failures: 0
+Saved to V5_IGE_V1\analysis\outputs\a_reference/
+step B1 B2 fit quality 
+L2 San Diego: 114 origins
+L2 Los Angeles: 114 origins
+L2 San Francisco: 114 origins
+L3 San Diego: 114 origins
+L3 Los Angeles: 114 origins
+L3 San Francisco: 114 origins
+L3B San Diego: 114 origins
+L3B Los Angeles: 114 origins
+L3B San Francisco: 114 origins
+L3T San Diego: 114 origins
+L3T Los Angeles: 114 origins
+L3T San Francisco: 114 origins
+
+End of window fit, all origins (MAE, normalized MAE):
+model        county    outcome   n      mae  nmae  male      bias
+   L2   Los Angeles admissions 114   32.296 0.206 0.491   -17.820
+   L2   Los Angeles      cases 114 1767.315 0.448 1.022 -1402.906
+   L2     San Diego admissions 114    6.446 0.148 0.137     2.081
+   L2     San Diego      cases 114  274.918 0.243 0.255   -59.071
+   L2 San Francisco admissions 114    1.090 0.145 0.190    -0.102
+   L2 San Francisco      cases 114   58.683 0.265 0.232    19.712
+   L3   Los Angeles admissions 114   22.609 0.144 0.142    12.022
+   L3   Los Angeles      cases 114  807.110 0.204 0.229    23.796
+   L3     San Diego admissions 114    5.983 0.137 0.115     3.175
+   L3     San Diego      cases 114  269.642 0.238 0.207    48.320
+   L3 San Francisco admissions 114    1.063 0.142 0.189    -0.126
+   L3 San Francisco      cases 114   66.253 0.299 0.238    26.858
+  L3B   Los Angeles admissions 114   20.653 0.131 0.140     6.388
+  L3B   Los Angeles      cases 114 1010.565 0.256 0.228   513.027
+  L3B     San Diego admissions 114    5.480 0.126 0.110     1.688
+  L3B     San Diego      cases 114  280.747 0.248 0.211    98.096
+  L3B San Francisco admissions 114    1.135 0.151 0.194    -0.392
+  L3B San Francisco      cases 114   72.345 0.326 0.243    33.847
+  L3T   Los Angeles admissions 114   18.853 0.120 0.139     1.669
+  L3T   Los Angeles      cases 114 1085.946 0.275 0.226   569.352
+  L3T     San Diego admissions 114    4.299 0.099 0.103     0.115
+  L3T     San Diego      cases 114  273.897 0.242 0.210    96.696
+  L3T San Francisco admissions 114    1.282 0.171 0.202    -0.459
+  L3T San Francisco      cases 114   72.579 0.327 0.244    33.281
+
+Saved to V5_IGE_V1\analysis\outputs\b1_fit/
+step B3 B4 paired forecasts 
+benchmark ARIMA_ADM in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase17_layer3_c1 vs first phase: n=2037, max |difference| = 0
+benchmark ARIMA_ADM in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase17b_layer3b vs first phase: n=2037, max |difference| = 0
+benchmark ARIMA_ADM in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+benchmark NAIVE_ADM in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+benchmark CASELAG in phase19_layer3t vs first phase: n=2037, max |difference| = 0
+calendar exceptions (wholly future leads not 2, 3, 4): [('San Diego', datetime.date(2021, 5, 22), (3, 4))]
+
+All origins, model minus ARIMA, block 4 interval:
+model        county         set   n  mae_model  mae_bench  skill  wins  ties  losses  mean_diff  diff_lo_b4  diff_hi_b4  top10_share_model_error
+   L2   Los Angeles future_h2_4 114     84.082     90.269  0.069    54     0      60     -6.187     -39.732      23.181                    0.395
+   L2   Los Angeles   hist_h1_3 114     64.389     61.366 -0.049    52     0      62      3.023     -20.312      22.700                    0.349
+   L2     San Diego future_h2_4 109     22.425     23.375  0.041    67     0      42     -0.950      -9.145       6.419                    0.494
+   L2     San Diego   hist_h1_3 110     16.683     16.038 -0.040    62     0      48      0.645      -4.971       6.573                    0.484
+   L2 San Francisco future_h2_4 114      5.443      4.068 -0.338    59     0      55      1.374      -0.557       2.962                    0.490
+   L2 San Francisco   hist_h1_3 114      3.475      2.987 -0.164    65     0      49      0.489      -0.626       1.377                    0.441
+   L3   Los Angeles future_h2_4 114    158.598     90.269 -0.757    63     0      51     68.328     -30.416     144.105                    0.737
+   L3   Los Angeles   hist_h1_3 114     96.961     61.366 -0.580    59     0      55     35.595     -18.209      86.239                    0.693
+   L3     San Diego future_h2_4 109     38.448     23.375 -0.645    59     0      50     15.073      -4.844      37.063                    0.635
+   L3     San Diego   hist_h1_3 110     25.015     16.038 -0.560    57     0      53      8.977      -3.156      23.086                    0.603
+   L3 San Francisco future_h2_4 114      7.625      4.068 -0.874    55     0      59      3.556       0.082       6.561                    0.601
+   L3 San Francisco   hist_h1_3 114      4.257      2.987 -0.425    60     0      54      1.271      -0.376       2.611                    0.530
+  L3B   Los Angeles future_h2_4 114    251.745     90.269 -1.789    57     0      57    161.476      -8.145     332.879                    0.792
+  L3B   Los Angeles   hist_h1_3 114    134.726     61.366 -1.195    60     0      54     73.360     -11.631     178.460                    0.759
+  L3B     San Diego future_h2_4 109     47.868     23.375 -1.048    59     0      50     24.493      -3.633      61.803                    0.697
+  L3B     San Diego   hist_h1_3 110     28.141     16.038 -0.755    60     0      50     12.103      -2.888      32.719                    0.654
+  L3B San Francisco future_h2_4 114      8.470      4.068 -1.082    56     0      58      4.402       0.218       8.525                    0.645
+  L3B San Francisco   hist_h1_3 114      4.452      2.987 -0.491    61     0      53      1.465      -0.292       3.078                    0.551
+  L3T   Los Angeles future_h2_4 114    227.640     90.269 -1.522    58     0      56    137.371     -24.754     299.914                    0.821
+  L3T   Los Angeles   hist_h1_3 114    119.273     61.366 -0.944    56     0      58     57.906     -22.560     153.204                    0.786
+  L3T     San Diego future_h2_4 109     35.313     23.375 -0.511    66     0      43     11.938      -9.144      36.274                    0.726
+  L3T     San Diego   hist_h1_3 110     20.369     16.038 -0.270    69     0      41      4.332      -6.593      16.186                    0.659
+  L3T San Francisco future_h2_4 114      7.339      4.068 -0.804    61     0      53      3.270      -0.002       5.991                    0.597
+  L3T San Francisco   hist_h1_3 114      3.822      2.987 -0.280    62     0      52      0.835      -0.486       1.948                    0.473
+
+Historical check (L3B minus ARIMA, seed 20261012):
+model benchmark        county   n  mean_diff  ci_lo_seed20261012  ci_hi_seed20261012
+  L3B     ARIMA   Los Angeles 114      73.36               -9.26              187.50
+  L3B     ARIMA     San Diego 110      12.10               -2.98               35.19
+  L3B     ARIMA San Francisco 114       1.47               -0.25                3.23
+
+Saved to V5_IGE_V1\analysis\outputs\b3_forecast/
+step B5 serology 
+validation dates per county: {'Los Angeles': 21, 'San Diego': 21, 'San Francisco': 21}
+
+Mean absolute difference with donor estimates (pp) and paired reduction L3 to L3B (block 4 interval):
+       county       era  n_dates  L2_mean_abs_pp  L3_mean_abs_pp  L3B_mean_abs_pp  L3B_median_abs_pp  L3B_mean_signed_pp  L3_to_L3B_mean_reduction_pp  L3_to_L3B_red_lo_b4  L3_to_L3B_red_hi_b4  L3_to_L3B_relative_reduction  L3_n_band_asym  L3B_n_band_asym
+  Los Angeles       all       21           45.39           44.90             7.94               8.52                6.27                        36.96                32.86                44.68                          0.82               0               20
+  Los Angeles 2020_2021       17           46.94           46.94             7.77               8.52                7.77                        39.16                32.45                45.34                          0.83               0               17
+  Los Angeles      2022        4           38.82           36.25             8.66               8.77               -0.11                        27.59                  NaN                  NaN                          0.76               0                3
+    San Diego       all       21           24.99           22.86             3.16               1.52               -0.93                        19.70                17.22                26.78                          0.86               6               19
+    San Diego 2020_2021       17           23.42           23.42             1.54               1.37                0.80                        21.88                16.97                26.78                          0.93               4               17
+    San Diego      2022        4           31.66           20.46            10.03               8.49               -8.30                        10.43                  NaN                  NaN                          0.51               2                2
+San Francisco       all       21           15.86           15.33             6.21               2.67               -2.35                         9.12                 3.42                16.22                          0.59              17               17
+San Francisco 2020_2021       17           17.29           17.29             2.38               1.92                2.38                        14.90                12.85                16.86                          0.86              13               17
+San Francisco      2022        4            9.79            7.00            22.48              22.50              -22.48                       -15.48                  NaN                  NaN                         -2.21               4                0
+
+Saved to V5_IGE_V1\analysis\outputs\b5_serology/
+step C1 full reconstruction 
+San Diego: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.210, max population error 1.22e-15 (2 s)
+Los Angeles: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.325, max population error 8.88e-16 (2 s)
+San Francisco: 114 weeks, 2020-08-08 to 2022-10-14, total ratio 1.334, max population error 1.89e-15 (2 s)
+
+By period:
+       county       period  n_weeks  ratio obs_peak_week model_peak_week  peak_shift_days  obs_peak  model_peak
+    San Diego P1_FirstWave        8  0.898    2020-08-30      2020-08-23               -7    24.286      20.925
+    San Diego  P2_Winter20       26  1.060    2021-01-03      2021-01-10                7   156.857     190.335
+    San Diego     P3_Delta       34  0.943    2021-08-15      2021-08-08               -7    71.429      70.175
+    San Diego   P4_Omicron       21  0.944    2022-01-09      2022-01-09                0   157.143     176.180
+    San Diego   P5_BA2_BA5       23  2.284    2022-07-17      2022-07-31               14    64.429     139.944
+    San Diego    full span      112  1.210    2022-01-09      2021-01-10             -364   157.143     190.335
+  Los Angeles P1_FirstWave        8  0.873    2020-08-09      2020-08-09                0   130.857     138.105
+  Los Angeles  P2_Winter20       26  1.271    2021-01-03      2021-01-03                0   819.714    1085.361
+  Los Angeles     P3_Delta       35  0.597    2021-08-08      2021-08-01               -7   191.714     101.805
+  Los Angeles   P4_Omicron       21  0.644    2022-01-09      2022-01-09                0   629.286     416.186
+  Los Angeles   P5_BA2_BA5       23  3.792    2022-07-10      2022-07-31               21   160.143     656.268
+  Los Angeles    full span      113  1.325    2021-01-03      2021-01-03                0   819.714    1085.361
+San Francisco P1_FirstWave        8  0.730    2020-08-09      2020-08-09                0     5.429       5.320
+San Francisco  P2_Winter20       26  1.578    2021-01-10      2021-01-10                0    17.714      33.780
+San Francisco     P3_Delta       35  1.084    2021-08-15      2021-08-01              -14    11.714      14.010
+San Francisco   P4_Omicron       21  1.226    2022-01-16      2022-01-09               -7    32.286      37.241
+San Francisco   P5_BA2_BA5       23  1.452    2022-07-24      2022-08-07               14    16.429      24.480
+San Francisco    full span      113  1.334    2022-01-16      2022-01-09               -7    32.286      37.241
+
+Donor dates inside the span:
+                n  mean_abs_pp  within
+county                                
+Los Angeles    20     7.926517      20
+San Diego      20     2.085396      19
+San Francisco  20     6.020672      18
+
+stitch check: {"max_rel_state": 4.894297813475947e-07, "max_rel_adm": 8.5635903218979e-06, "inputs_match_all": true}
+
+Saved to V5_IGE_V1\analysis\outputs\c1_reconstruction/
+step C3 scenario diagnostics 
+Phase 18B, primary chain, by week ahead (median across origins):
+       county  h  n_origins  coverage  env_rel_width_median  P0_over_obs_median  P0_over_obs_median_growth  P0_over_obs_median_decline  pct_P3_median  pct_P4_median
+  Los Angeles  1         43     0.000                 0.000               1.001                      1.108                       0.957         -0.000          0.000
+  Los Angeles  2         43     0.000                 0.001               1.032                      1.421                       0.938         -0.032          0.033
+  Los Angeles  3         43     0.023                 0.062               0.995                      1.746                       0.847         -0.290          0.291
+  Los Angeles  4         43     0.140                 0.236               0.955                      2.262                       0.810         -0.801          0.812
+  Los Angeles  5         43     0.186                 0.425               0.890                      2.989                       0.713         -1.731          1.771
+  Los Angeles  6         43     0.186                 0.605               0.786                      2.808                       0.703         -2.526          2.604
+  Los Angeles  7         43     0.209                 0.734               0.609                      1.435                       0.567         -3.646          3.806
+  Los Angeles  8         43     0.186                 0.891               0.599                      0.631                       0.569         -5.162          5.466
+    San Diego  1         43     0.000                 0.000               1.096                      1.143                       1.086         -0.000          0.000
+    San Diego  2         43     0.000                 0.001               1.162                      1.270                       1.002         -0.045          0.045
+    San Diego  3         43     0.024                 0.064               1.079                      1.498                       0.921         -0.325          0.326
+    San Diego  4         43     0.095                 0.243               1.067                      1.995                       1.027         -0.885          0.894
+    San Diego  5         43     0.071                 0.442               0.960                      2.234                       0.749         -2.122          2.164
+    San Diego  6         43     0.071                 0.617               1.186                      2.886                       0.882         -2.878          2.974
+    San Diego  7         43     0.167                 0.770               0.831                      3.612                       0.763         -4.262          4.462
+    San Diego  8         43     0.119                 0.941               0.864                      1.057                       0.672         -5.952          6.340
+San Francisco  1         43     0.000                 0.000               0.956                      0.909                       0.969         -0.000          0.000
+San Francisco  2         43     0.000                 0.001               0.924                      0.910                       0.930         -0.052          0.052
+San Francisco  3         43     0.070                 0.063               0.883                      0.974                       0.850         -0.448          0.451
+San Francisco  4         43     0.070                 0.235               0.852                      0.895                       0.840         -1.094          1.106
+San Francisco  5         43     0.163                 0.432               0.829                      1.134                       0.789         -1.775          1.801
+San Francisco  6         43     0.163                 0.612               0.786                      1.195                       0.751         -2.850          2.899
+San Francisco  7         43     0.163                 0.797               1.036                      1.377                       0.847         -3.601          3.740
+San Francisco  8         43     0.116                 0.979               0.642                      1.091                       0.642         -5.077          5.353
+
+Wholly future weeks (week 1 = first week beginning after the origin):
+       county  future_week  n  inside  coverage  env_rel_width_median  P0_mae
+  Los Angeles            1 43       0     0.000                 0.001  64.171
+  Los Angeles            2 43       1     0.023                 0.062 125.048
+  Los Angeles            3 43       6     0.140                 0.236 220.526
+  Los Angeles            4 43       8     0.186                 0.425 346.645
+  Los Angeles            5 43       8     0.186                 0.605 461.765
+  Los Angeles            6 43       9     0.209                 0.734 514.497
+  Los Angeles            7 43       8     0.186                 0.891 496.183
+    San Diego            1 42       0     0.000                 0.001  14.533
+    San Diego            2 42       1     0.024                 0.064  25.055
+    San Diego            3 42       4     0.095                 0.243  43.453
+    San Diego            4 42       3     0.071                 0.441  67.582
+    San Diego            5 42       3     0.071                 0.604  90.821
+    San Diego            6 42       7     0.167                 0.764 103.674
+    San Diego            7 41       5     0.122                 0.941 106.446
+San Francisco            1 43       0     0.000                 0.001   2.098
+San Francisco            2 43       3     0.070                 0.063   3.672
+San Francisco            3 43       3     0.070                 0.235   6.425
+San Francisco            4 43       7     0.163                 0.432  10.053
+San Francisco            5 43       7     0.163                 0.612  13.459
+San Francisco            6 43       7     0.163                 0.797  14.917
+San Francisco            7 43       5     0.116                 0.979  14.504
+
+Separation from P0 (median first week ahead reaching 1, 5, 10 %):
+       county scenario  n  median_first_h_1pct  median_first_h_5pct  median_first_h_10pct  n_never_1pct  n_never_5pct  n_never_10pct  median_pct_at_h8
+  Los Angeles       P1 43                  3.0                  4.0                   4.0             0             0              0        -37.512947
+  Los Angeles       P2 43                  3.0                  4.0                   4.0             0             0              0         52.270335
+  Los Angeles       P3 43                  4.0                  6.0                   7.0             5            21             29         -5.162345
+  Los Angeles       P4 43                  4.0                  6.0                   7.0             5            19             27          5.465753
+    San Diego       P1 43                  3.0                  4.0                   4.0             0             0              0        -38.890634
+    San Diego       P2 43                  3.0                  4.0                   4.0             0             0              0         54.866148
+    San Diego       P3 43                  4.0                  6.0                   7.0             5            18             25         -5.951529
+    San Diego       P4 43                  4.0                  6.0                   7.0             5            16             25          6.340238
+San Francisco       P1 43                  3.0                  4.0                   4.0             0             0              0        -38.418120
+San Francisco       P2 43                  3.0                  4.0                   4.0             0             0              0         56.058504
+San Francisco       P3 43                  4.0                  5.0                   6.0             5            21             25         -5.076917
+San Francisco       P4 43                  4.0                  5.0                   6.0             5            20             25          5.353277
+
+Phase 18 hindsight scenarios, separation from S0:
+       county      period scenario first_week_1pct first_week_5pct first_week_10pct  max_abs_pct   max_week  pct_total_admissions
+  Los Angeles   behaviour       B0      2020-10-10      2020-10-17       2020-10-31         64.1 2021-01-02                  54.6
+  Los Angeles   behaviour       B1      2020-10-31      2020-11-28       2021-01-02         22.4 2021-03-27                  10.2
+  Los Angeles vaccination       V0      2021-01-30      2021-02-20       2021-03-06       7051.8 2021-07-17                 208.7
+  Los Angeles vaccination       V1      2021-03-13      2021-03-27       2021-04-03        -92.6 2021-11-27                  -9.0
+  Los Angeles vaccination       V2      2021-01-02      2021-01-30       2021-02-13        -67.3 2021-08-14                 -12.4
+    San Diego   behaviour       B0      2020-10-10      2020-10-17       2020-10-24         73.3 2021-03-27                  50.2
+    San Diego   behaviour       B1      2020-10-31      2020-11-28       2021-01-02         24.4 2021-03-27                   9.8
+    San Diego vaccination       V0      2021-01-30      2021-02-20       2021-03-06       8424.6 2021-07-10                 312.4
+    San Diego vaccination       V1      2021-03-27      2021-04-03       2021-04-10        -91.0 2021-10-09                 -21.4
+    San Diego vaccination       V2      2021-01-02      2021-01-23       2021-02-06        -72.3 2021-07-31                 -22.8
+San Francisco   behaviour       B0      2020-10-10      2020-10-17       2020-10-31         95.3 2021-03-27                  36.2
+San Francisco   behaviour       B1      2020-10-31      2020-12-12       2021-02-13         20.0 2021-03-27                   6.9
+San Francisco vaccination       V0      2021-01-30      2021-02-20       2021-03-06      39908.5 2021-06-26                 579.8
+San Francisco vaccination       V2      2021-01-02      2021-01-23       2021-02-06        -85.3 2021-07-10                 -37.5
+
+Saved to V5_IGE_V1\analysis\outputs\c3_scenarios/
+ALL STEPS DONE Sat 12/12/2026 19:17:17.37 

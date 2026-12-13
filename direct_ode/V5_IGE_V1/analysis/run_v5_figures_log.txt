@@ -1,0 +1,9 @@
+start Sat 12/12/2026 19:40:57.33 
+figures env 3.14.3 reportlab 4.4.9 pandas 3.0.1
+saved fig1_model_versions
+saved fig2_fit
+saved fig3_serology
+saved fig4_forecast
+saved fig5_reconstruction
+saved fig6_vaccination
+DONE Sat 12/12/2026 19:41:00.83 
